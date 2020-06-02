@@ -34,3 +34,6 @@ Save and convert files `Ctrl + S`.
 <br>
 <br>
 Image zoom functionality
+<br>
+<br>
+Slideshow `F11` with adjustable timer in the Settings window `F4`
