@@ -51,3 +51,5 @@
 * `wpg ` 
 * `xbm ` 
 * `xpm ` 
+
+if you have 7-Zip or WinRAR installed, comic book archives (`.cbr`, `.cb7`, .`cbt`, .`cbz`, `.cba`) and common archives with images inside can be extracted
