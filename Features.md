@@ -23,11 +23,14 @@ You can Change how the application sorts through the files right from the contex
 
 Pressing `3` enables the auto window sizing feature. It will resize the window to the image's size, while keeping the window centered.<br> Pressing `4` also enables the window sizing feature, but the image will be stretched to the monitor's height, while retaining aspect ratio. 
 
+
+<img src="https://i.imgur.com/t1nVO1b.png" align="right" width="502" height="445"/>
+
+View and access most recent files in the contextmenu, including ones from web addresses.
+
 Rotate image left or right by pressing `Up`, `Down` || `W`, `S`.
 
 Flip image back and forth (horizontally) by pressing `F`.
-
-
 
 
 Switch between normal and minimal interface by pressing `Alt + Z`.
@@ -40,9 +43,6 @@ Toggleable scroll function by pressing `X`
 
 Scroll function supports auto scroll, by `middle mouse` clicking
 
-
-<img src="https://i.imgur.com/t1nVO1b.png" align="left" width="502" height="445"/>
-View and access most recent files in the contextmenu, including ones from web addresses.
 
 
 Slideshow `F11` with adjustable timer in the Settings window `F4`
