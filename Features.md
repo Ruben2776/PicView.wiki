@@ -1,6 +1,6 @@
 <h2>Features:</h2>
 <img src="https://i.imgur.com/EGd42BA.png" align="left" width="357" height="470"/>
-<h3>File management features</h3>
+<h3>File Management Features</h3>
 <p>Copy <code>Ctrl + C</code>, Move <code>Ctrl + X</code>.</p>
 <p>Paste <code>Ctrl + V</code> images, file paths, web addresses or base64 images.</p>
 <p>Open image in another application by pressing <code>E</code></p>
@@ -15,10 +15,13 @@
 
  > The file name can be renamed or moved right in the title bar!
 
-### Image Features
+### Quick Image file Navigation Features
+<img src="https://i.imgur.com/2I1wtFu.png" align="left" width="428" height="459"/>
+
+Change how the application sorts through the files right from the context menu.
 
 Quick image rotation `Up`, `Down` || `W`, `S` and flipping `F`
-<br>
+
 
 [Large file support](https://github.com/Ruben2776/PicView/wiki/File-support)
 
