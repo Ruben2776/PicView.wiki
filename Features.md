@@ -8,10 +8,15 @@
 <p>Drag and drop from Windows explorer, or web addresses from your browser.</p>
 <p>Save and convert files <code>Ctrl + S</code>.</p>
 <p>Print image <code>Ctrl + P</code>.</p>
-<img src="https://i.imgur.com/1I6GwDP.png" width="500"/>
 <p>Rename files <code>F2</code>, for easy file management of photos/images.</p>
 <p>Send file to the recycle bin <code>Delete</code> or permanently delete it <code>Shift + Delete</code>.</p>
 <p>View file details <code>Ctrl + I</code>.<,p>
+
+<img src="https://i.imgur.com/1I6GwDP.png" width="500"/>
+
+ > The file name can be renamed or moved right in the title bar!
+
+### Image Features
 
 Quick image rotation `Up`, `Down` || `W`, `S` and flipping `F`
 <br>
