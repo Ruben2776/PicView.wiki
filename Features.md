@@ -25,7 +25,7 @@ Pressing `3` enables the auto window sizing feature. It will resize the window t
 
 Rotate image left or right by pressing `Up`, `Down` || `W`, `S`.
 
-Toggle image flipping by pressing `F`.
+Flip image back and forth (horizontally) by pressing `F`.
 
 
 
@@ -40,7 +40,9 @@ Toggleable scroll function by pressing `X`
 
 Scroll function supports auto scroll, by `middle mouse` clicking
 
-Image zoom functionality
+
+<img src="https://i.imgur.com/t1nVO1b.png" align="left" width="502" height="445"/>
+View and access most recent files in the contextmenu, including ones from web addresses.
 
 
 Slideshow `F11` with adjustable timer in the Settings window `F4`
