@@ -1,4 +1,3 @@
-<h2>Features:</h2>
 <img src="https://i.imgur.com/EGd42BA.png" align="left" width="357" height="470"/>
 <h3>File Management Features</h3>
 <p>Copy <code>Ctrl + C</code>, Move <code>Ctrl + X</code>.</p>
@@ -24,7 +23,9 @@ You can Change how the application sorts through the files right from the contex
 
 Pressing `3` enables the auto window sizing feature. It will resize the window to the image's size, while keeping the window centered.<br> Pressing `4` also enables the window sizing feature, but the image will be stretched to the monitor's height, while retaining aspect ratio. 
 
-Quick image rotation `Up`, `Down` || `W`, `S` and flipping `F`
+Rotate image left or right by pressing `Up`, `Down` || `W`, `S`.
+
+Toggle image flipping by pressing `F`.
 
 
 [Large file support](https://github.com/Ruben2776/PicView/wiki/File-support)
