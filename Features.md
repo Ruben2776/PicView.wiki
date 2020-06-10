@@ -2,7 +2,7 @@
 <h3>File Management Features</h3>
 <p>Copy <code>Ctrl + C</code>, Move <code>Ctrl + X</code>.</p>
 <p>Paste <code>Ctrl + V</code> images, file paths, web addresses or base64 images.</p>
-<p>Open image in another application by pressing <code>E</code></p>
+<p>Open image in another application by pressing <code>E</code>.</p>
 <p>Locating current image in Windows file explorer <code>F3</code>.</p>
 <p>Drag and drop from Windows explorer, or web addresses from your browser.</p>
 <p>Save and convert files <code>Ctrl + S</code>.</p>
@@ -28,27 +28,22 @@ Rotate image left or right by pressing `Up`, `Down` || `W`, `S`.
 Toggle image flipping by pressing `F`.
 
 
-[Large file support](https://github.com/Ruben2776/PicView/wiki/File-support)
+
 
 Switch between normal and minimal interface by pressing `Alt + Z`.
-<br>
-<br>
+
+
 A fullscreen image gallery and a contained image gallery
-<br>
-<br>
-<br>
+
+
 Toggleable scroll function by pressing `X`
-<br> 
+
 Scroll function supports auto scroll, by `middle mouse` clicking
-<br>
-<br>
 
-<br>
-<br>
-
-<br>
-<br>
 Image zoom functionality
-<br>
-<br>
+
+
 Slideshow `F11` with adjustable timer in the Settings window `F4`
+
+
+[Large file support](https://github.com/Ruben2776/PicView/wiki/File-support)
