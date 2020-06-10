@@ -1,4 +1,21 @@
-## Features:
+<h2>Features:</h2>
+<img src="https://i.imgur.com/EGd42BA.png" align="left" width="357" height="470"/>
+<h3>File management features</h3>
+<p>Copy <code>Ctrl + C</code>, Move <code>Ctrl + X</code>.</p>
+<p>Paste <code>Ctrl + V</code> images, file paths, web addresses or base64 images.</p>
+<p>Open image in another application by pressing <code>E</code></p>
+<p>Locating current image in Windows file explorer <code>F3</code>.</p>
+<p>Drag and drop from Windows explorer, or web addresses from your browser.</p>
+<p>Save and convert files <code>Ctrl + S</code>.</p>
+<p>Print image <code>Ctrl + P</code>.</p>
+<img src="https://i.imgur.com/1I6GwDP.png" width="500"/>
+<p>Rename files <code>F2</code>, for easy file management of photos/images.</p>
+<p>Send file to the recycle bin <code>Delete</code> or permanently delete it <code>Shift + Delete</code>.</p>
+<p>View file details <code>Ctrl + I</code>.<,p>
+
+Quick image rotation `Up`, `Down` || `W`, `S` and flipping `F`
+<br>
+
 [Large file support](https://github.com/Ruben2776/PicView/wiki/File-support)
 
 Switch between normal and minimal interface by pressing `Alt + Z`.
@@ -7,30 +24,16 @@ Switch between normal and minimal interface by pressing `Alt + Z`.
 A fullscreen image gallery and a contained image gallery
 <br>
 <br>
-Copy `Ctrl + C`, Move `Ctrl + X` and rename files `F2`, for easy file management of photos/images.
-<br>
-Paste `Ctrl + V` images, file paths, web addresses or base64 images.
-<br>
-Open image in another application by pressing `E`
-<br>
-Locating current image in Windows file explorer `F3`
-<br>
-<br>
-Quick image rotation `Up`, `Down` || `W`, `S` and flipping `F`
-<br>
-<br>
-Drag and drop from Windows explorer
-<br>
 <br>
 Toggleable scroll function by pressing `X`
 <br> 
 Scroll function supports auto scroll, by `middle mouse` clicking
 <br>
 <br>
-Print image `Ctrl + P`
+
 <br>
 <br>
-Save and convert files `Ctrl + S`.
+
 <br>
 <br>
 Image zoom functionality
