@@ -18,7 +18,11 @@
 ### Quick Image file Navigation Features
 <img src="https://i.imgur.com/2I1wtFu.png" align="left" width="428" height="459"/>
 
-Change how the application sorts through the files right from the context menu.
+You can Change how the application sorts through the files right from the context menu.
+
+**Switch between image scaling modes;** Pressing `1` Centers the image in the window, while retaining the image's original size. <br> Pressing `2` Also centers the image in the window, but the image will be stretched to window height, while retaining aspect ratio. 
+
+Pressing `3` enables the auto window sizing feature. It will resize the window to the image's size, while keeping the window centered.<br> Pressing `4` also enables the window sizing feature, but the image will be stretched to the monitor's height, while retaining aspect ratio. 
 
 Quick image rotation `Up`, `Down` || `W`, `S` and flipping `F`
 
