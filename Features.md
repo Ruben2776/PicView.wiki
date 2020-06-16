@@ -44,8 +44,13 @@ Toggleable scroll function by pressing `X`
 Scroll function supports auto scroll, by `middle mouse` clicking
 
 
-
 Slideshow `F11` with adjustable timer in the Settings window `F4`
 
 
-[Large file support](https://github.com/Ruben2776/PicView/wiki/File-support)
+If you have 7-Zip or WinRAR installed, you can view images inside archive files such `.zip`, `.rar`, etc, and comic book archives (`.cbr`, `.cb7`, `.cbt`, .`cbz`, `.cba`).
+
+
+[Large File Support](https://github.com/Ruben2776/PicView/wiki/File-support)
+
+
+[Image Galleries]https://github.com/Ruben2776/PicView/wiki/Image-Galleries
