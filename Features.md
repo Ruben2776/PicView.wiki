@@ -53,4 +53,4 @@ If you have 7-Zip or WinRAR installed, you can view images inside archive files 
 [Large File Support](https://github.com/Ruben2776/PicView/wiki/File-support)
 
 
-[Image Galleries]https://github.com/Ruben2776/PicView/wiki/Image-Galleries
+[Image Galleries](https://github.com/Ruben2776/PicView/wiki/Image-Galleries)
