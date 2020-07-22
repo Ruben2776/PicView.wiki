@@ -9,7 +9,5 @@ Project is built with WPF C# using .NET Core 3.1.
 2. Update NuGet packages
 3. Hit F5
 
-Currently I'm just a single developer working on this. My interest mostly lie in UI design and UX and just being creative. So forgive me if some of my code is not the best. I'm willing to improve, so if you see code that can be made better, you're welcome to create an issue for it. 
-
 ## Project architecture
 _Coming soon!_
