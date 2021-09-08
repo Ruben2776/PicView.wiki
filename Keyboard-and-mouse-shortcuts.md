@@ -1,1 +1,0 @@
-![Keyboard Shortcuts](https://i.imgur.com/oXqwHSb.png)
